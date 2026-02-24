@@ -1,5 +1,3 @@
-.SUFFIXES: .F .o
-
 OBJS = \
 	scan_input.o \
 	mpas_mesh.o \
@@ -33,6 +31,6 @@ target_mesh.o:
 clean:
 	rm -f *.mod *.o convert_mpas
 
-.F.o:
+%.o : %.F90
 	rm -f $@ $*.mod
-	$(FC) $(FFLAGS) -c $*.F $(FCINCLUDES)
+	$(FC) $(FFLAGS) -c $< $(FCINCLUDES)
