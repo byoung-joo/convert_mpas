@@ -1,0 +1,6 @@
+startlat = -90.0
+endlat   =  90.0
+startlon = -180.0
+endlon   =  180.0
+nlat = 721
+nlon = 1440
